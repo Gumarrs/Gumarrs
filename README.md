@@ -57,7 +57,6 @@ Hi, I'm **Agus Marsadualan** (`Gumarrs`). I enjoy building web applications, exp
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gumarrs&layout=compact&hide_border=true&bg_color=101722&title_color=A9C7E8&text_color=D8DEE9" alt="Most used languages" />
 
 <img
-  height="165"
   src="https://streak-stats.demolab.com/?user=Gumarrs&theme=tokyonight&hide_border=true&background=0D1117&stroke=263445&ring=B9A4E8&fire=E7C9A5&currStreakNum=A9C7E8&sideNums=A9C7E8&currStreakLabel=A9C7E8&sideLabels=A9C7E8&dates=8FC7B5&timezone=Asia%2FJakarta"
   width="90%"
   alt="GitHub Streak Stats"
