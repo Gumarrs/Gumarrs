@@ -40,12 +40,12 @@ Hi, I'm **Agus Marsadualan** (`Gumarrs`). I enjoy building web applications, exp
 
 <!-- PROJECTS:START -->
 <!-- Automatically lists up to 6 recently pushed public repositories. -->
+- [**belajar-fundamental**](https://github.com/Gumarrs/belajar-fundamental) — Public repository · TypeScript · updated 2026-11-29
+- [**Manajement_stock_cahyo**](https://github.com/Gumarrs/Manajement_stock_cahyo) — Public repository · HTML · updated 2026-11-28
 - [**karier-kedua**](https://github.com/Gumarrs/karier-kedua) — Public repository · TypeScript · updated 2026-11-27
 - [**invitation**](https://github.com/Gumarrs/invitation) — Public repository · Vue · updated 2026-11-26
 - [**cv_builder**](https://github.com/Gumarrs/cv_builder) — Bantuin bikin cv buat yang mager · TypeScript · updated 2026-11-24
 - [**gambar-yukk**](https://github.com/Gumarrs/gambar-yukk) — Public repository · TypeScript · updated 2026-11-13
-- [**Pulsa_Personal_Finance**](https://github.com/Gumarrs/Pulsa_Personal_Finance) — Public repository · Vue · updated 2026-11-12
-- [**Valora_Anime**](https://github.com/Gumarrs/Valora_Anime) — Public repository · TypeScript · updated 2026-11-10
 <!-- PROJECTS:END -->
 
 
