@@ -40,7 +40,7 @@ Hi, I'm **Agus Marsadualan** (`Gumarrs`). I enjoy building web applications, exp
 
 <!-- PROJECTS:START -->
 <!-- Automatically lists up to 6 recently pushed public repositories. -->
-- [**belajar-fundamental**](https://github.com/Gumarrs/belajar-fundamental) — Public repository · TypeScript · updated 2026-11-30
+- [**belajar-fundamental**](https://github.com/Gumarrs/belajar-fundamental) — Public repository · TypeScript · updated 2026-12-01
 - [**statement_cc**](https://github.com/Gumarrs/statement_cc) — Public repository · HTML · updated 2026-11-30
 - [**Manajement_stock_cahyo**](https://github.com/Gumarrs/Manajement_stock_cahyo) — Public repository · HTML · updated 2026-11-28
 - [**karier-kedua**](https://github.com/Gumarrs/karier-kedua) — Public repository · TypeScript · updated 2026-11-27
