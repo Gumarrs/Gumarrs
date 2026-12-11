@@ -40,12 +40,12 @@ Hi, I'm **Agus Marsadualan** (`Gumarrs`). I enjoy building web applications, exp
 
 <!-- PROJECTS:START -->
 <!-- Automatically lists up to 6 recently pushed public repositories. -->
+- [**rekap_finding**](https://github.com/Gumarrs/rekap_finding) — Public repository · JavaScript · updated 2026-12-11
+- [**Petty-cash-Analytics-Control**](https://github.com/Gumarrs/Petty-cash-Analytics-Control) — Public repository · HTML · updated 2026-12-11
 - [**statement_cc**](https://github.com/Gumarrs/statement_cc) — Public repository · HTML · updated 2026-12-10
-- [**rekap_finding**](https://github.com/Gumarrs/rekap_finding) — Public repository · JavaScript · updated 2026-12-10
 - [**belajar-fundamental**](https://github.com/Gumarrs/belajar-fundamental) — Public repository · TypeScript · updated 2026-12-05
 - [**anomaly_check**](https://github.com/Gumarrs/anomaly_check) — Public repository · JavaScript · updated 2026-12-04
 - [**Manajement_stock_cahyo**](https://github.com/Gumarrs/Manajement_stock_cahyo) — Public repository · HTML · updated 2026-11-28
-- [**karier-kedua**](https://github.com/Gumarrs/karier-kedua) — Public repository · TypeScript · updated 2026-11-27
 <!-- PROJECTS:END -->
 
 
