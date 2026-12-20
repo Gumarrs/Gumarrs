@@ -40,12 +40,12 @@ Hi, I'm **Agus Marsadualan** (`Gumarrs`). I enjoy building web applications, exp
 
 <!-- PROJECTS:START -->
 <!-- Automatically lists up to 6 recently pushed public repositories. -->
+- [**EDAS-ESB-to-Data-Analysis-Sync**](https://github.com/Gumarrs/EDAS-ESB-to-Data-Analysis-Sync) — Public repository · HTML · updated 2026-12-19
+- [**Dashboard-CC**](https://github.com/Gumarrs/Dashboard-CC) — Public repository · TypeScript · updated 2026-12-19
 - [**Dashboard_ccUpdate**](https://github.com/Gumarrs/Dashboard_ccUpdate) — update · TypeScript · updated 2026-12-18
-- [**Dashboard-CC**](https://github.com/Gumarrs/Dashboard-CC) — Public repository · TypeScript · updated 2026-12-18
 - [**RMD-Raw-Material**](https://github.com/Gumarrs/RMD-Raw-Material) — Public repository · HTML · updated 2026-12-17
 - [**Return_Tracking**](https://github.com/Gumarrs/Return_Tracking) — Public repository · HTML · updated 2026-12-17
 - [**rekap_finding**](https://github.com/Gumarrs/rekap_finding) — Public repository · JavaScript · updated 2026-12-16
-- [**Petty-cash-Analytics-Control**](https://github.com/Gumarrs/Petty-cash-Analytics-Control) — Public repository · HTML · updated 2026-12-15
 <!-- PROJECTS:END -->
 
 
