@@ -40,12 +40,12 @@ Hi, I'm **Agus Marsadualan** (`Gumarrs`). I enjoy building web applications, exp
 
 <!-- PROJECTS:START -->
 <!-- Automatically lists up to 6 recently pushed public repositories. -->
+- [**SORA---Store-Operations-Recording-Application**](https://github.com/Gumarrs/SORA---Store-Operations-Recording-Application) — Public repository · HTML · updated 2026-12-22
 - [**EDAS-ESB-to-Data-Analysis-Sync**](https://github.com/Gumarrs/EDAS-ESB-to-Data-Analysis-Sync) — Public repository · HTML · updated 2026-12-21
 - [**mcu**](https://github.com/Gumarrs/mcu) — Public repository · updated 2026-12-21
 - [**Dashboard-CC**](https://github.com/Gumarrs/Dashboard-CC) — Public repository · TypeScript · updated 2026-12-21
 - [**Dashboard_ccUpdate**](https://github.com/Gumarrs/Dashboard_ccUpdate) — update · TypeScript · updated 2026-12-18
 - [**RMD-Raw-Material**](https://github.com/Gumarrs/RMD-Raw-Material) — Public repository · HTML · updated 2026-12-17
-- [**Return_Tracking**](https://github.com/Gumarrs/Return_Tracking) — Public repository · HTML · updated 2026-12-17
 <!-- PROJECTS:END -->
 
 
