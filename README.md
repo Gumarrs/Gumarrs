@@ -42,7 +42,7 @@ I enjoy building web applications, exploring full-stack development, and experim
 
 <img src="./assets/title-squad.svg" width="100%" alt="Barça Tech Squad" />
 
-<img src="./assets/tools.svg" width="100%" alt="Barça Tech Squad: PHP, Laravel, Vue.js, Node.js, JavaScript, TypeScript, MySQL, HTML5, CSS3, Git, GitHub, VS Code" />
+<img src="./assets/squad.svg" width="100%" alt="Barça Tech Squad: PHP, JavaScript, TypeScript, Dart, HTML5, CSS3, Laravel, Vue.js, Node.js, Tailwind CSS, Flutter, Composer, MySQL, PostgreSQL, Odoo, ERP, Apps Script, Git, GitHub, VS Code, Vercel, Netlify, Postman" />
 
 <br/>
 
