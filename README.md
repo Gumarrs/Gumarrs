@@ -12,6 +12,10 @@
 
 <br/>
 
+<img src="./assets/ticker.svg" width="100%" alt="Visca el Barça — code, coffee, anime" />
+
+<br/>
+
 <img src="./assets/title-about.svg" width="100%" alt="About Me" />
 
 <div align="center">
@@ -28,9 +32,13 @@ I enjoy building web applications, exploring full-stack development, and experim
 
 <br/>
 
-<img src="./assets/title-tools.svg" width="100%" alt="Tech Arsenal" />
+<img src="./assets/title-tools.svg" width="100%" alt="Barça Tech Squad" />
 
-<img src="./assets/tools.svg" width="100%" alt="PHP, Laravel, Vue.js, Node.js, JavaScript, TypeScript, MySQL, HTML5, CSS3, Git, GitHub, VS Code" />
+<img src="./assets/tools.svg" width="100%" alt="Barça Tech Squad: PHP, Laravel, Vue.js, Node.js, JavaScript, TypeScript, MySQL, HTML5, CSS3, Git, GitHub, VS Code" />
+
+<br/>
+
+<img src="./assets/tikitaka.svg" width="100%" alt="Workflow: idea, design, code, test, deploy" />
 
 <br/>
 
@@ -70,6 +78,10 @@ I enjoy building web applications, exploring full-stack development, and experim
 <img src="https://raw.githubusercontent.com/Gumarrs/Gumarrs/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation" />
 
 </div>
+
+<br/>
+
+<img src="./assets/scoreboard.svg" width="100%" alt="Gumarrs FC 5 - 0 Bugs United" />
 
 <br/>
 
