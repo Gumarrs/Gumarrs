@@ -1,83 +1,76 @@
 <div align="center">
 
-<img src="./assets/cozy-banner.png" width="100%" alt="Cozy anime developer coding in a rainy night" />
+<img src="./assets/hero.svg" width="100%" alt="Agus Marsadualan (Gumarrs) — Full Stack Developer" />
 
-<img src="./assets/cozy-hello.gif" width="320" alt="Anime developer waving hello in a cozy rainy room" />
+<br/>
 
-<h2>Hey there, welcome to my little corner of GitHub! ☕🌙</h2>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=900&color=A9C7E8&center=true&vCenter=true&width=650&lines=Agus+Marsadualan+%7C+Gumarrs;Full+Stack+Developer+%F0%9F%92%BB;AI+%26+Technology+Enthusiast+%F0%9F%A4%96;Building+ideas+into+real+projects;Code+.+Coffee+.+Anime+.+Repeat+%F0%9F%8C%99" alt="Animated typing introduction" />
-
-### 🌧️ Code, create, explore — one cozy commit at a time.
+<a href="https://github.com/Gumarrs?tab=followers"><img src="https://img.shields.io/github/followers/Gumarrs?style=for-the-badge&logo=github&label=Followers&color=B794FF&labelColor=0D1021" alt="Followers" /></a>
+<a href="https://github.com/Gumarrs?tab=repositories"><img src="https://img.shields.io/badge/Explore-My_Repositories-FF8FC7?style=for-the-badge&labelColor=0D1021" alt="Repositories" /></a>
+<img src="https://komarev.com/ghpvc/?username=Gumarrs&style=for-the-badge&color=2bb3d4&label=VISITORS" alt="Profile visitors" />
 
 </div>
 
+<br/>
 
-## 🌙 About Me
+<img src="./assets/title-about.svg" width="100%" alt="About Me" />
 
-Hi, I'm **Agus Marsadualan** (`Gumarrs`). I enjoy building web applications, exploring full-stack development, and experimenting with AI and emerging technology.
+<div align="center">
 
+<img src="./assets/cozy-hello.gif" width="300" alt="Anime developer waving hello" />
 
-- 💻 **Focus:** Full Stack Development
-- 🤖 **Curious about:** AI, new tools, and emerging tech
-- 🧩 **Enjoy:** Turning ideas into useful applications
-- 🌙 **Off-screen:** Anime, cozy desk setups, and late-night inspiration
+<img src="./assets/about.svg" width="100%" alt="Profile summary" />
 
+</div>
+
+I enjoy building web applications, exploring full-stack development, and experimenting with AI and emerging technology.
 
 > *Turning curiosity into code, and ideas into something real.*
 
+<br/>
 
-## 🧰 Tech Stack & Tools
+<img src="./assets/title-tools.svg" width="100%" alt="Tech Arsenal" />
 
-<div align="center">
+<img src="./assets/tools.svg" width="100%" alt="PHP, Laravel, Vue.js, Node.js, JavaScript, TypeScript, MySQL, HTML5, CSS3, Git, GitHub, VS Code" />
 
-<img src="https://skillicons.dev/icons?i=php,laravel,vue,nodejs,js,ts,mysql,html,css,git,github,vscode&theme=dark" alt="Technology stack icons" />
+<br/>
 
-</div>
-
-
-## 🚀 Recently Updated Public Projects
+<img src="./assets/title-projects.svg" width="100%" alt="Quest Log — recently updated projects" />
 
 <!-- PROJECTS:START -->
 <!-- Automatically lists up to 6 recently pushed public repositories. -->
-- [**SORA---Store-Operations-Recording-Application**](https://github.com/Gumarrs/SORA---Store-Operations-Recording-Application) — Public repository · HTML · updated 2026-12-22
-- [**EDAS-ESB-to-Data-Analysis-Sync**](https://github.com/Gumarrs/EDAS-ESB-to-Data-Analysis-Sync) — Public repository · HTML · updated 2026-12-21
-- [**mcu**](https://github.com/Gumarrs/mcu) — Public repository · updated 2026-12-21
-- [**Dashboard-CC**](https://github.com/Gumarrs/Dashboard-CC) — Public repository · TypeScript · updated 2026-12-21
-- [**Dashboard_ccUpdate**](https://github.com/Gumarrs/Dashboard_ccUpdate) — update · TypeScript · updated 2026-12-18
-- [**RMD-Raw-Material**](https://github.com/Gumarrs/RMD-Raw-Material) — Public repository · HTML · updated 2026-12-17
+| ⚔️ Project | 📜 Description | 🔮 Language | 🗓️ Updated |
+|---|---|---|---|
+| [**SORA---Store-Operations-Recording-Application**](https://github.com/Gumarrs/SORA---Store-Operations-Recording-Application) | Public repository | HTML | 2026-12-22 |
+| [**EDAS-ESB-to-Data-Analysis-Sync**](https://github.com/Gumarrs/EDAS-ESB-to-Data-Analysis-Sync) | Public repository | HTML | 2026-12-21 |
+| [**mcu**](https://github.com/Gumarrs/mcu) | Public repository | — | 2026-12-21 |
+| [**Dashboard-CC**](https://github.com/Gumarrs/Dashboard-CC) | Public repository | TypeScript | 2026-12-21 |
+| [**Dashboard_ccUpdate**](https://github.com/Gumarrs/Dashboard_ccUpdate) | update | TypeScript | 2026-12-18 |
+| [**RMD-Raw-Material**](https://github.com/Gumarrs/RMD-Raw-Material) | Public repository | HTML | 2026-12-17 |
 <!-- PROJECTS:END -->
 
+<br/>
 
-## 📊 GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Gumarrs&show_icons=true&hide_border=true&bg_color=101722&title_color=A9C7E8&icon_color=B9A4E8&text_color=D8DEE9&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gumarrs&layout=compact&hide_border=true&bg_color=101722&title_color=A9C7E8&text_color=D8DEE9" alt="Most used languages" />
-
-<img
-  src="https://streak-stats.demolab.com/?user=Gumarrs&theme=tokyonight&hide_border=true&background=0D1117&stroke=263445&ring=B9A4E8&fire=E7C9A5&currStreakNum=A9C7E8&sideNums=A9C7E8&currStreakLabel=A9C7E8&sideLabels=A9C7E8&dates=8FC7B5&timezone=Asia%2FJakarta"
-  width="90%"
-  alt="GitHub Streak Stats"
-/>
-
-</div>
-
-
-## 🐍 Contribution Snake
+<img src="./assets/title-stats.svg" width="100%" alt="Player Stats" />
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Gumarrs/Gumarrs/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Gumarrs&show_icons=true&rank_icon=github&hide_border=true&bg_color=0D1021&title_color=FF8FC7&text_color=D8DEF0&icon_color=6FE3FF&ring_color=B794FF" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gumarrs&layout=compact&hide_border=true&bg_color=0D1021&title_color=FF8FC7&text_color=D8DEF0&icon_color=6FE3FF&ring_color=B794FF" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com/?user=Gumarrs&hide_border=true&background=0D1021&stroke=2A2F52&ring=B794FF&fire=FF8FC7&currStreakNum=FFD479&sideNums=6FE3FF&currStreakLabel=FF8FC7&sideLabels=B794FF&dates=8CF0B8&timezone=Asia%2FJakarta" width="90%" alt="GitHub streak" />
 
 </div>
 
+<br/>
+
+<img src="./assets/title-snake.svg" width="100%" alt="Daily Training — contribution snake" />
 
 <div align="center">
 
-### 🫖 Thanks for stopping by. Stay curious, keep building.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:4B4968,100:172337" width="100%" alt="Decorative footer" />
+<img src="https://raw.githubusercontent.com/Gumarrs/Gumarrs/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation" />
 
 </div>
+
+<br/>
+
+<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />

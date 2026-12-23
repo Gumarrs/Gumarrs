@@ -31,15 +31,16 @@ jobs:
             const repos = await response.json();
             const selected = repos.filter(r => !r.fork && r.name.toLowerCase() !== username.toLowerCase())
               .sort((a,b) => new Date(b.pushed_at || b.updated_at) - new Date(a.pushed_at || a.updated_at)).slice(0,6);
-            const body = selected.length ? selected.map(r => {
-              const desc = r.description ? r.description.replace(/[\r\n]+/g,' ').replace(/[<>]/g,'') : 'Public repository';
-              const lang = r.language ? ` · ${r.language}` : '';
-              const date = r.pushed_at ? ` · updated ${new Date(r.pushed_at).toISOString().slice(0,10)}` : '';
-              return `- [**${r.name}**](${r.html_url}) — ${desc}${lang}${date}`;
+            const clean = t => t.replace(/[\r\n]+/g,' ').replace(/[<>]/g,'').replace(/\|/g,'\\|');
+            const header = '| ⚔️ Project | 📜 Description | 🔮 Language | 🗓️ Updated |\n|---|---|---|---|\n';
+            const body = selected.length ? header + selected.map(r => {
+              const desc = r.description ? clean(r.description) : 'Public repository';
+              const date = r.pushed_at ? new Date(r.pushed_at).toISOString().slice(0,10) : '—';
+              return `| [**${r.name}**](${r.html_url}) | ${desc} | ${r.language || '—'} | ${date} |`;
             }).join('\n') : '- No public projects found yet.';
             const section = `${start}\n<!-- Automatically lists up to 6 recently pushed public repositories. -->\n${body}\n${end}`;
             if (!readme.includes(start) || !readme.includes(end)) throw new Error('Project markers not found in README');
-            const updated = readme.replace(new RegExp(`${start}[\\s\\S]*?${end}`), section);
+            const updated = readme.replace(new RegExp(`${start}[\\s\\S]*?${end}`), () => section);
             fs.writeFileSync(readmePath, updated);
           })().catch(e => {console.error(e); process.exit(1)});
           NODE
