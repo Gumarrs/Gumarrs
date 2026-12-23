@@ -16,6 +16,10 @@
 
 <br/>
 
+<img src="./assets/neko.svg" width="100%" alt="Neko mascot cheering" />
+
+<br/>
+
 <img src="./assets/title-about.svg" width="100%" alt="About Me" />
 
 <div align="center">
@@ -32,7 +36,11 @@ I enjoy building web applications, exploring full-stack development, and experim
 
 <br/>
 
-<img src="./assets/title-tools.svg" width="100%" alt="Barça Tech Squad" />
+<img src="./assets/status.svg" width="100%" alt="Character status" />
+
+<br/>
+
+<img src="./assets/title-squad.svg" width="100%" alt="Barça Tech Squad" />
 
 <img src="./assets/tools.svg" width="100%" alt="Barça Tech Squad: PHP, Laravel, Vue.js, Node.js, JavaScript, TypeScript, MySQL, HTML5, CSS3, Git, GitHub, VS Code" />
 
@@ -78,6 +86,10 @@ I enjoy building web applications, exploring full-stack development, and experim
 <img src="https://raw.githubusercontent.com/Gumarrs/Gumarrs/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation" />
 
 </div>
+
+<br/>
+
+<img src="./assets/scene.svg" width="100%" alt="Anime sunset train scene" />
 
 <br/>
 
