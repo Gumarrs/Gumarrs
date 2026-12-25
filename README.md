@@ -42,7 +42,7 @@
 
 <img src="./assets/title-squad.svg" width="100%" alt="Barça Tech Squad" />
 
-<img src="./assets/squad.svg" width="100%" alt="Barça Tech Squad: PHP, Python, JavaScript, TypeScript, Dart, HTML5, CSS3, Laravel, Django, Flask, React, Next.js, Vue.js, Node.js, Tailwind CSS, Flutter, MySQL, PostgreSQL, Excel, Google Sheets, Power BI, Odoo, ERP, Apps Script, Git, GitHub, VS Code, Composer, Postman, Docker, Linux, Figma, REST API, Vercel, Netlify" />
+<img src="./assets/squad-35.svg" width="100%" alt="Barça Tech Squad: PHP, Python, JavaScript, TypeScript, Dart, HTML5, CSS3, Laravel, Django, Flask, React, Next.js, Vue.js, Node.js, Tailwind CSS, Flutter, MySQL, PostgreSQL, Excel, Google Sheets, Power BI, Odoo, ERP, Apps Script, Git, GitHub, VS Code, Composer, Postman, Docker, Linux, Figma, REST API, Vercel, Netlify" />
 
 <br/>
 
