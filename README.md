@@ -56,12 +56,12 @@
 <!-- Automatically lists up to 6 recently pushed public repositories. -->
 | ⚔️ Project | 📜 Description | 🔮 Language | 🗓️ Updated |
 |---|---|---|---|
+| [**karier-kedua**](https://github.com/Gumarrs/karier-kedua) | Public repository | Vue | 2026-12-24 |
+| [**Analisis-Comprehensive-Anomaly-Review-CAR-**](https://github.com/Gumarrs/Analisis-Comprehensive-Anomaly-Review-CAR-) | Public repository | JavaScript | 2026-12-24 |
 | [**SORA---Store-Operations-Recording-Application**](https://github.com/Gumarrs/SORA---Store-Operations-Recording-Application) | Public repository | HTML | 2026-12-22 |
 | [**EDAS-ESB-to-Data-Analysis-Sync**](https://github.com/Gumarrs/EDAS-ESB-to-Data-Analysis-Sync) | Public repository | HTML | 2026-12-21 |
 | [**mcu**](https://github.com/Gumarrs/mcu) | Public repository | — | 2026-12-21 |
 | [**Dashboard-CC**](https://github.com/Gumarrs/Dashboard-CC) | Public repository | TypeScript | 2026-12-21 |
-| [**Dashboard_ccUpdate**](https://github.com/Gumarrs/Dashboard_ccUpdate) | update | TypeScript | 2026-12-18 |
-| [**RMD-Raw-Material**](https://github.com/Gumarrs/RMD-Raw-Material) | Public repository | HTML | 2026-12-17 |
 <!-- PROJECTS:END -->
 
 <br/>
